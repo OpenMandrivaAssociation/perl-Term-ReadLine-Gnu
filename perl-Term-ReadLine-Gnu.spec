@@ -4,10 +4,10 @@
 Summary:	Perl extension for the GNU Readline/History Library 
 Name:		perl-%{modname}
 Version:	1.47
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Term-ReadLine-Gnu
 Source0:	http://www.cpan.org/modules/by-module/Term/%{modname}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	perl-devel
